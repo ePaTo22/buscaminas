@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Buscaminas">
+    <title>Buscaminas</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Main Screen -->
+        <div id="mainScreen" class="main-screen">
+            <h1>Buscaminas</h1>
+            <div class="difficulty-buttons">
+                <button class="difficulty-btn" data-difficulty="easy" type="button">
+                    <div class="difficulty-title">Fácil</div>
+                    <div class="difficulty-info">9x9, 10 minas</div>
+                </button>
+                <button class="difficulty-btn" data-difficulty="medium" type="button">
+                    <div class="difficulty-title">Medio</div>
+                    <div class="difficulty-info">16x16, 40 minas</div>
+                </button>
+                <button class="difficulty-btn" data-difficulty="hard" type="button">
+                    <div class="difficulty-title">Difícil</div>
+                    <div class="difficulty-info">20x20, 99 minas</div>
+                </button>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="game-screen" style="display: none;">
+            <div class="top-bar">
+                <button id="homeBtn" class="home-btn" type="button" aria-label="Volver al menú" title="Volver al menú">🏠</button>
+                <div id="mineCounter" class="counter" aria-label="Minas restantes">010</div>
+                <button id="faceBtn" class="face-btn" type="button" aria-label="Reiniciar partida" title="Reiniciar partida">😊</button>
+                <div id="timeCounter" class="counter" aria-label="Tiempo transcurrido">000</div>
+                <button id="flagBtn" class="flag-btn" type="button" aria-label="Alternar modo bandera" aria-pressed="false" title="Modo bandera desactivado">🚩</button>
+            </div>
+            <p id="statusText" class="status-text" aria-live="polite">Elegí una casilla para empezar.</p>
+            <div id="board"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
